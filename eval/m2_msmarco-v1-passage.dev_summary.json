@@ -1,0 +1,292 @@
+{
+  "split": "msmarco-v1-passage.dev",
+  "n_queries": 6980,
+  "systems": [
+    "bm25",
+    "splade_pp_ed",
+    "dense",
+    "hybrid_a0.06"
+  ],
+  "missing_runs": [],
+  "baseline": "splade_pp_ed",
+  "metrics": {
+    "rr10": {
+      "mean": {
+        "bm25": 0.18398616227770956,
+        "splade_pp_ed": 0.38265821849274567,
+        "dense": 0.3584042843498431,
+        "hybrid_a0.06": 0.36829370764542685
+      },
+      "pairwise": {
+        "bm25_vs_splade_pp_ed": {
+          "tie_rate": 0.37707736389684815,
+          "n_ties": 2632,
+          "mean_ndcg10_diff_within_rr10_ties": -0.0010670092331215406
+        },
+        "bm25_vs_dense": {
+          "tie_rate": 0.3958452722063037,
+          "n_ties": 2763,
+          "mean_ndcg10_diff_within_rr10_ties": -0.0010945372390936037
+        },
+        "bm25_vs_hybrid_a0.06": {
+          "tie_rate": 0.4106017191977077,
+          "n_ties": 2866,
+          "mean_ndcg10_diff_within_rr10_ties": -0.001075132933955045
+        },
+        "splade_pp_ed_vs_dense": {
+          "tie_rate": 0.5100286532951289,
+          "n_ties": 3560,
+          "mean_ndcg10_diff_within_rr10_ties": 0.0005468132227489337
+        },
+        "splade_pp_ed_vs_hybrid_a0.06": {
+          "tie_rate": 0.5063037249283667,
+          "n_ties": 3534,
+          "mean_ndcg10_diff_within_rr10_ties": 0.00034371126723871186
+        },
+        "dense_vs_hybrid_a0.06": {
+          "tie_rate": 0.701862464183381,
+          "n_ties": 4899,
+          "mean_ndcg10_diff_within_rr10_ties": -0.00014609425880925594
+        }
+      },
+      "oracle": {
+        "group": [
+          "bm25",
+          "splade_pp_ed",
+          "dense"
+        ],
+        "oracle_mean": 0.48563429526538415,
+        "baseline_mean": 0.38265821849274567,
+        "gain_over_baseline": 0.10297607677263836,
+        "gain_ci": [
+          0.09828836926365579,
+          0.10809725064811027
+        ],
+        "gain_relative_pct": 26.910718703037748,
+        "queries_baseline_is_best": 5022,
+        "queries_strictly_better_than_baseline": 1958,
+        "strict_wins": {
+          "bm25": 618,
+          "splade_pp_ed": 1572,
+          "dense": 1226
+        },
+        "queries_where_best_is_tied": 3564,
+        "queries_where_all_tied": 2115,
+        "mean_systems_at_best": 1.8136103151862464,
+        "gain_share_top10pct_queries": 0.6482895233720604
+      },
+      "vs_bm25": {
+        "mean_diff": -0.19867205621503617,
+        "ci": [
+          -0.2081870593987356,
+          -0.18893042195388185
+        ],
+        "frac_queries_positive": 0.1159025787965616
+      },
+      "vs_dense": {
+        "mean_diff": -0.024253934142902625,
+        "ci": [
+          -0.03131104459453313,
+          -0.016948989743939602
+        ],
+        "frac_queries_positive": 0.21002865329512893
+      },
+      "quality_neutral": {
+        "definition": "every system in ['bm25', 'splade_pp_ed', 'dense'] produces an identical rr10 on the query",
+        "fraction": 0.3030085959885387,
+        "n": 2115,
+        "fraction_gain_le_0.001": 0.7194842406876791,
+        "fraction_gain_le_0.01": 0.7194842406876791
+      }
+    },
+    "ndcg10": {
+      "mean": {
+        "bm25": 0.228371020822125,
+        "splade_pp_ed": 0.4489375574090241,
+        "dense": 0.4194065364347934,
+        "hybrid_a0.06": 0.43266901486239223
+      },
+      "pairwise": {
+        "bm25_vs_splade_pp_ed": {
+          "tie_rate": 0.3742120343839542,
+          "n_ties": 2612,
+          "mean_rr10_diff_within_ndcg10_ties": 0.0
+        },
+        "bm25_vs_dense": {
+          "tie_rate": 0.39140401146131804,
+          "n_ties": 2732,
+          "mean_rr10_diff_within_ndcg10_ties": 0.0
+        },
+        "bm25_vs_hybrid_a0.06": {
+          "tie_rate": 0.405730659025788,
+          "n_ties": 2832,
+          "mean_rr10_diff_within_ndcg10_ties": 0.0
+        },
+        "splade_pp_ed_vs_dense": {
+          "tie_rate": 0.5045845272206304,
+          "n_ties": 3522,
+          "mean_rr10_diff_within_ndcg10_ties": 0.0
+        },
+        "splade_pp_ed_vs_hybrid_a0.06": {
+          "tie_rate": 0.5021489971346705,
+          "n_ties": 3505,
+          "mean_rr10_diff_within_ndcg10_ties": 0.0
+        },
+        "dense_vs_hybrid_a0.06": {
+          "tie_rate": 0.6964183381088825,
+          "n_ties": 4861,
+          "mean_rr10_diff_within_ndcg10_ties": 0.0
+        }
+      },
+      "oracle": {
+        "group": [
+          "bm25",
+          "splade_pp_ed",
+          "dense"
+        ],
+        "oracle_mean": 0.5422237407777022,
+        "baseline_mean": 0.4489375574090241,
+        "gain_over_baseline": 0.09328618336867815,
+        "gain_ci": [
+          0.08911177389887863,
+          0.0976941767309503
+        ],
+        "gain_relative_pct": 20.779322609376994,
+        "queries_baseline_is_best": 5020,
+        "queries_strictly_better_than_baseline": 1960,
+        "strict_wins": {
+          "bm25": 618,
+          "splade_pp_ed": 1607,
+          "dense": 1239
+        },
+        "queries_where_best_is_tied": 3516,
+        "queries_where_all_tied": 2098,
+        "mean_systems_at_best": 1.804297994269341,
+        "gain_share_top10pct_queries": 0.5872779512122136
+      },
+      "vs_bm25": {
+        "mean_diff": -0.2205665365868991,
+        "ci": [
+          -0.22946451083909536,
+          -0.21132489761502737
+        ],
+        "frac_queries_positive": 0.11475644699140401
+      },
+      "vs_dense": {
+        "mean_diff": -0.02953102097423065,
+        "ci": [
+          -0.035843723432741594,
+          -0.02326971582027637
+        ],
+        "frac_queries_positive": 0.21060171919770773
+      },
+      "quality_neutral": {
+        "definition": "every system in ['bm25', 'splade_pp_ed', 'dense'] produces an identical ndcg10 on the query",
+        "fraction": 0.3005730659025788,
+        "n": 2098,
+        "fraction_gain_le_0.001": 0.7191977077363897,
+        "fraction_gain_le_0.01": 0.7199140401146131
+      }
+    }
+  },
+  "coverage": {
+    "bm25": {
+      "judged_at_10_mean": 0.03944126074498567,
+      "queries_with_zero_judged_at_10": 4289,
+      "queries_at_least_90pct_judged_at_10": 0
+    },
+    "splade_pp_ed": {
+      "judged_at_10_mean": 0.07017191977077364,
+      "queries_with_zero_judged_at_10": 2227,
+      "queries_at_least_90pct_judged_at_10": 0
+    },
+    "dense": {
+      "judged_at_10_mean": 0.06528653295128939,
+      "queries_with_zero_judged_at_10": 2539,
+      "queries_at_least_90pct_judged_at_10": 0
+    },
+    "hybrid_a0.06": {
+      "judged_at_10_mean": 0.06769340974212035,
+      "queries_with_zero_judged_at_10": 2375,
+      "queries_at_least_90pct_judged_at_10": 0
+    }
+  },
+  "cost": {
+    "latency_serial_ms": {
+      "bm25": 35.56408170498908,
+      "splade_pp_ed": 183.42646026918666,
+      "dense": 1598.88703419175
+    },
+    "always_baseline_ms": 183.42646026918666,
+    "oracle3_ms": 416.53812252134566,
+    "oracle3_relative_cost": 2.2708725988063936,
+    "oracle3_gain_rr10": 0.10297607677263836,
+    "note": "perfect-information routing; a ceiling, not an achievable cost",
+    "threshold_curve": [
+      {
+        "tau": 0.0,
+        "n_routed": 6980,
+        "frac_routed": 1.0,
+        "rr10": 0.48563429526538415,
+        "latency_ms": 416.53812252134566
+      },
+      {
+        "tau": 0.01,
+        "n_routed": 1958,
+        "frac_routed": 0.2805157593123209,
+        "rr10": 0.48563429526538415,
+        "latency_ms": 416.53812252134566
+      },
+      {
+        "tau": 0.05,
+        "n_routed": 1872,
+        "frac_routed": 0.2681948424068768,
+        "rr10": 0.4852828375858461,
+        "latency_ms": 403.5777858010583
+      },
+      {
+        "tau": 0.1,
+        "n_routed": 1687,
+        "frac_routed": 0.24169054441260746,
+        "rr10": 0.48335556237776867,
+        "latency_ms": 378.15647251432637
+      },
+      {
+        "tau": 0.2,
+        "n_routed": 1183,
+        "frac_routed": 0.1694842406876791,
+        "rr10": 0.47298750397962436,
+        "latency_ms": 314.6984125606354
+      },
+      {
+        "tau": 0.25,
+        "n_routed": 1106,
+        "frac_routed": 0.15845272206303726,
+        "rr10": 0.47069842406876794,
+        "latency_ms": 305.3549424284853
+      },
+      {
+        "tau": 0.333,
+        "n_routed": 953,
+        "frac_routed": 0.13653295128939827,
+        "rr10": 0.46498925501432664,
+        "latency_ms": 285.7509313635387
+      },
+      {
+        "tau": 0.5,
+        "n_routed": 830,
+        "frac_routed": 0.11891117478510028,
+        "rr10": 0.45887211761495433,
+        "latency_ms": 273.3504205822756
+      },
+      {
+        "tau": 1.0,
+        "n_routed": 47,
+        "frac_routed": 0.006733524355300859,
+        "rr10": 0.38939174284804656,
+        "latency_ms": 187.35820427523126
+      }
+    ]
+  },
+  "figure": "/home/harsh-upadhyay/Documents/CS Projects/Query-Adaptive-Retrieval/figures/frontier_three_systems_msmarco-v1-passage.dev.png"
+}

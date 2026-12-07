@@ -1,0 +1,8 @@
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+pyserini==2.5.0
+faiss-cpu==1.16.1
+pytrec-eval-terrier==0.5.11
+torch==2.15.0
+transformers==5.26.0

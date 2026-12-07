@@ -1,0 +1,241 @@
+{
+  "split": "msmarco-v1-passage.dev",
+  "n_queries_in_qrels": 6980,
+  "n_judgments": 7437,
+  "judgments_per_query_mean": 1.0654727793696275,
+  "relevant_per_query_mean": 1.0654727793696275,
+  "relevant_per_query_median": 1.0,
+  "queries_with_exactly_one_relevant": 6590,
+  "queries_with_zero_relevant": 0,
+  "systems": {
+    "bm25": {
+      "mrr_1000_standard": 0.1960196489067198,
+      "mrr_10_standard": 0.18398616227770956,
+      "mrr_10_condensed": 0.8584527220630372,
+      "mrr_10_optimistic_bound": 1.0,
+      "recall_1000_standard": 0.8526146131805158,
+      "recall_1000_condensed": 0.8526146131805158,
+      "ndcg_10_standard": 0.228371020822125,
+      "ndcg_10_condensed": 0.8539597287839324,
+      "bpref": 0.8526146131805158,
+      "map_1000": 0.19255308831803827,
+      "judged_at_10": 0.03944126074498567,
+      "judged_at_100": 0.006936825350486285,
+      "judged_at_1000": 0.0009180403871982414,
+      "queries_with_zero_judged_at_10": 4289,
+      "queries_at_least_thr_judged_at_10": 0,
+      "mrr_10_ci": {
+        "mean": 0.18398616227770956,
+        "lo": 0.17686880742029384,
+        "hi": 0.1913678707872834
+      },
+      "mrr_10_ci_condensed": {
+        "mean": 0.8584527220630372,
+        "lo": 0.8502865329512894,
+        "hi": 0.8664756446991404
+      }
+    },
+    "splade_pp_ed": {
+      "mrr_1000_standard": 0.39341967507962144,
+      "mrr_10_standard": 0.38265821849274567,
+      "mrr_10_condensed": 0.9845272206303725,
+      "mrr_10_optimistic_bound": 1.0,
+      "recall_1000_standard": 0.9831064947468959,
+      "recall_1000_condensed": 0.9831064947468959,
+      "ndcg_10_standard": 0.4489375574090241,
+      "ndcg_10_condensed": 0.9834494807608023,
+      "bpref": 0.9831064947468959,
+      "map_1000": 0.3881266095009479,
+      "judged_at_10": 0.07017191977077364,
+      "judged_at_100": 0.009617478510028653,
+      "judged_at_1000": 0.0010459885386819487,
+      "queries_with_zero_judged_at_10": 2227,
+      "queries_at_least_thr_judged_at_10": 0,
+      "mrr_10_ci": {
+        "mean": 0.38265821849274567,
+        "lo": 0.3737210340201028,
+        "hi": 0.3917816138513667
+      },
+      "mrr_10_ci_condensed": {
+        "mean": 0.9845272206303725,
+        "lo": 0.9816618911174785,
+        "hi": 0.9873925501432664
+      }
+    }
+  },
+  "pairwise": {
+    "n_paired_queries": 6980,
+    "identical_top10_lists": 0,
+    "standard_unjudged_is_nonrelevant": {
+      "n": 6980,
+      "wins_bm25": 809,
+      "wins_splade_pp_ed": 3539,
+      "ties": 2632,
+      "win_rate_bm25": 0.1159025787965616,
+      "win_rate_splade_pp_ed": 0.5070200573065903,
+      "tie_rate": 0.37707736389684815,
+      "mean_diff_bm25_minus_splade_pp_ed": -0.19867205621503617,
+      "ci_mean_diff": {
+        "mean": -0.19867205621503617,
+        "lo": -0.2081870593987356,
+        "hi": -0.18893042195388185
+      },
+      "mean_diff_among_non_ties": -0.3189353616331537
+    },
+    "condensed_drop_unjudged": {
+      "n": 6980,
+      "wins_bm25": 18,
+      "wins_splade_pp_ed": 898,
+      "ties": 6064,
+      "win_rate_bm25": 0.0025787965616045844,
+      "win_rate_splade_pp_ed": 0.12865329512893983,
+      "tie_rate": 0.8687679083094556,
+      "mean_diff_bm25_minus_splade_pp_ed": -0.12607449856733524,
+      "ci_mean_diff": {
+        "mean": -0.12607449856733524,
+        "lo": -0.13438395415472779,
+        "hi": -0.11819126074498569
+      },
+      "mean_diff_among_non_ties": -0.9606986899563319
+    },
+    "optimistic_bound": {
+      "n": 6980,
+      "wins_bm25": 0,
+      "wins_splade_pp_ed": 0,
+      "ties": 6980,
+      "win_rate_bm25": 0.0,
+      "win_rate_splade_pp_ed": 0.0,
+      "tie_rate": 1.0,
+      "mean_diff_bm25_minus_splade_pp_ed": 0.0,
+      "ci_mean_diff": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "mean_diff_among_non_ties": NaN
+    },
+    "pool_bias_strata": {
+      "bm25_better_judged": {
+        "n": 214,
+        "wins_bm25": 212,
+        "wins_splade_pp_ed": 2,
+        "ties": 0,
+        "win_rate_bm25": 0.9906542056074766,
+        "win_rate_splade_pp_ed": 0.009345794392523364,
+        "tie_rate": 0.0,
+        "mean_diff_bm25_minus_splade_pp_ed": 0.3144488948227266,
+        "ci_mean_diff": {
+          "mean": 0.3144488948227266,
+          "lo": 0.2753372088710874,
+          "hi": 0.3530925956831331
+        },
+        "mean_diff_among_non_ties": 0.3144488948227266
+      },
+      "equal_judged_coverage": {
+        "n": 4447,
+        "wins_bm25": 584,
+        "wins_splade_pp_ed": 1242,
+        "ties": 2621,
+        "win_rate_bm25": 0.13132448841915897,
+        "win_rate_splade_pp_ed": 0.27928940859006074,
+        "tie_rate": 0.5893861029907803,
+        "mean_diff_bm25_minus_splade_pp_ed": -0.08194895078187187,
+        "ci_mean_diff": {
+          "mean": -0.08194895078187187,
+          "lo": -0.09181413544354854,
+          "hi": -0.07214739471232613
+        },
+        "mean_diff_among_non_ties": -0.1995766616248544
+      },
+      "splade_pp_ed_better_judged": {
+        "n": 2319,
+        "wins_bm25": 13,
+        "wins_splade_pp_ed": 2295,
+        "ties": 11,
+        "win_rate_bm25": 0.00560586459680897,
+        "win_rate_splade_pp_ed": 0.9896507115135834,
+        "tie_rate": 0.004743423889607589,
+        "mean_diff_bm25_minus_splade_pp_ed": -0.46985598609143236,
+        "ci_mean_diff": {
+          "mean": -0.46985598609143236,
+          "lo": -0.485148873693505,
+          "hi": -0.4561521454923784
+        },
+        "mean_diff_among_non_ties": -0.4720953343786966
+      },
+      "both_at_least_thr_judged": {
+        "n": 0
+      },
+      "neither_at_least_thr_judged": {
+        "n": 6980,
+        "wins_bm25": 809,
+        "wins_splade_pp_ed": 3539,
+        "ties": 2632,
+        "win_rate_bm25": 0.1159025787965616,
+        "win_rate_splade_pp_ed": 0.5070200573065903,
+        "tie_rate": 0.37707736389684815,
+        "mean_diff_bm25_minus_splade_pp_ed": -0.19867205621503617,
+        "ci_mean_diff": {
+          "mean": -0.19867205621503617,
+          "lo": -0.2081870593987356,
+          "hi": -0.18893042195388185
+        },
+        "mean_diff_among_non_ties": -0.3189353616331537
+      }
+    },
+    "oracle_ceiling": {
+      "default_system": "bm25",
+      "strong_system": "splade_pp_ed",
+      "mrr_10_bm25": 0.18398616227770956,
+      "mrr_10_splade_pp_ed": 0.38265821849274567,
+      "mrr_10_perfect_router": 0.4270421726474735,
+      "gain_over_always_bm25": 0.24305601036976396,
+      "gain_over_always_splade_pp_ed": 0.044383954154727796,
+      "gain_over_default_ci": {
+        "mean": 0.24305601036976396,
+        "lo": 0.23504524406467459,
+        "hi": 0.25080187013917316
+      },
+      "gain_over_splade_pp_ed_ci": {
+        "mean": 0.044383954154727796,
+        "lo": 0.040800289659798976,
+        "hi": 0.048223485752944925
+      },
+      "queries_where_b_helps": 3539,
+      "queries_where_b_hurts": 809,
+      "gain_share_top10pct_queries": 0.4063635457789916
+    },
+    "label_thinning": {
+      "0.1": {
+        "drop_rate": 0.1,
+        "mean_abs_change_in_win_rate": 0.0003803217015175953,
+        "std_abs_change_in_win_rate": 0.00031035760660646025,
+        "mean_tie_rate": 0.37905806064411934,
+        "mean_both_zero_rate": 0.29094533600440153,
+        "mean_diff_mean": -0.19782975281862128,
+        "std_diff_across_reps": 0.0011931198053510975,
+        "mean_oracle_gain_over_bm25": 0.2419800277357958
+      },
+      "0.25": {
+        "drop_rate": 0.25,
+        "mean_abs_change_in_win_rate": 0.0007606267032371209,
+        "std_abs_change_in_win_rate": 0.00044841845180548724,
+        "mean_tie_rate": 0.3823977599427193,
+        "mean_both_zero_rate": 0.295017605465,
+        "mean_diff_mean": -0.19639915816454365,
+        "std_diff_across_reps": 0.0026351724014333664,
+        "mean_oracle_gain_over_bm25": 0.24017862087141523
+      },
+      "0.5": {
+        "drop_rate": 0.5,
+        "mean_abs_change_in_win_rate": 0.0013418357853599546,
+        "std_abs_change_in_win_rate": 0.000798105247246825,
+        "mean_tie_rate": 0.3864259054968441,
+        "mean_both_zero_rate": 0.30125087172192894,
+        "mean_diff_mean": -0.1946506003541005,
+        "std_diff_across_reps": 0.005051198309478595,
+        "mean_oracle_gain_over_bm25": 0.23835618122522811
+      }
+    }
+  }
+}

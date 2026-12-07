@@ -1,0 +1,292 @@
+{
+  "split": "dl20-passage",
+  "n_queries": 54,
+  "systems": [
+    "bm25",
+    "splade_pp_ed",
+    "dense",
+    "hybrid_a0.06"
+  ],
+  "missing_runs": [],
+  "baseline": "splade_pp_ed",
+  "metrics": {
+    "rr10": {
+      "mean": {
+        "bm25": 0.8240740740740741,
+        "splade_pp_ed": 0.9552469135802468,
+        "dense": 0.9563492063492063,
+        "hybrid_a0.06": 0.9594356261022928
+      },
+      "pairwise": {
+        "bm25_vs_splade_pp_ed": {
+          "tie_rate": 0.7222222222222222,
+          "n_ties": 39,
+          "mean_ndcg10_diff_within_rr10_ties": -0.17687297037370442
+        },
+        "bm25_vs_dense": {
+          "tie_rate": 0.7037037037037037,
+          "n_ties": 38,
+          "mean_ndcg10_diff_within_rr10_ties": -0.15575337559149408
+        },
+        "bm25_vs_hybrid_a0.06": {
+          "tie_rate": 0.7037037037037037,
+          "n_ties": 38,
+          "mean_ndcg10_diff_within_rr10_ties": -0.17056377071425
+        },
+        "splade_pp_ed_vs_dense": {
+          "tie_rate": 0.9259259259259259,
+          "n_ties": 50,
+          "mean_ndcg10_diff_within_rr10_ties": 0.030316904123605416
+        },
+        "splade_pp_ed_vs_hybrid_a0.06": {
+          "tie_rate": 0.9259259259259259,
+          "n_ties": 50,
+          "mean_ndcg10_diff_within_rr10_ties": 0.01933693017522957
+        },
+        "dense_vs_hybrid_a0.06": {
+          "tie_rate": 0.9444444444444444,
+          "n_ties": 51,
+          "mean_ndcg10_diff_within_rr10_ties": -0.014351280560452824
+        }
+      },
+      "oracle": {
+        "group": [
+          "bm25",
+          "splade_pp_ed",
+          "dense"
+        ],
+        "oracle_mean": 0.9907407407407407,
+        "baseline_mean": 0.9552469135802468,
+        "gain_over_baseline": 0.035493827160493825,
+        "gain_ci": [
+          0.0,
+          0.08641975308641976
+        ],
+        "gain_relative_pct": 3.7156704361873993,
+        "queries_baseline_is_best": 51,
+        "queries_strictly_better_than_baseline": 3,
+        "strict_wins": {
+          "bm25": 2,
+          "splade_pp_ed": 0,
+          "dense": 1
+        },
+        "queries_where_best_is_tied": 51,
+        "queries_where_all_tied": 38,
+        "mean_systems_at_best": 2.6481481481481484,
+        "gain_share_top10pct_queries": 1.0
+      },
+      "vs_bm25": {
+        "mean_diff": -0.13117283950617284,
+        "ci": [
+          -0.22839506172839508,
+          -0.04381944444444447
+        ],
+        "frac_queries_positive": 0.05555555555555555
+      },
+      "vs_dense": {
+        "mean_diff": 0.0011022927689594347,
+        "ci": [
+          -0.037037037037037035,
+          0.041666666666666664
+        ],
+        "frac_queries_positive": 0.037037037037037035
+      },
+      "quality_neutral": {
+        "definition": "every system in ['bm25', 'splade_pp_ed', 'dense'] produces an identical rr10 on the query",
+        "fraction": 0.7037037037037037,
+        "n": 38,
+        "fraction_gain_le_0.001": 0.9444444444444444,
+        "fraction_gain_le_0.01": 0.9444444444444444
+      }
+    },
+    "ndcg10": {
+      "mean": {
+        "bm25": 0.4796366724252675,
+        "splade_pp_ed": 0.719668750165349,
+        "dense": 0.6882393744726825,
+        "hybrid_a0.06": 0.7015626150930031
+      },
+      "pairwise": {
+        "bm25_vs_splade_pp_ed": {
+          "tie_rate": 0.0,
+          "n_ties": 0,
+          "mean_rr10_diff_within_ndcg10_ties": NaN
+        },
+        "bm25_vs_dense": {
+          "tie_rate": 0.0,
+          "n_ties": 0,
+          "mean_rr10_diff_within_ndcg10_ties": NaN
+        },
+        "bm25_vs_hybrid_a0.06": {
+          "tie_rate": 0.0,
+          "n_ties": 0,
+          "mean_rr10_diff_within_ndcg10_ties": NaN
+        },
+        "splade_pp_ed_vs_dense": {
+          "tie_rate": 0.037037037037037035,
+          "n_ties": 2,
+          "mean_rr10_diff_within_ndcg10_ties": 0.0
+        },
+        "splade_pp_ed_vs_hybrid_a0.06": {
+          "tie_rate": 0.05555555555555555,
+          "n_ties": 3,
+          "mean_rr10_diff_within_ndcg10_ties": 0.0
+        },
+        "dense_vs_hybrid_a0.06": {
+          "tie_rate": 0.1111111111111111,
+          "n_ties": 6,
+          "mean_rr10_diff_within_ndcg10_ties": 0.0
+        }
+      },
+      "oracle": {
+        "group": [
+          "bm25",
+          "splade_pp_ed",
+          "dense"
+        ],
+        "oracle_mean": 0.7577681563637534,
+        "baseline_mean": 0.719668750165349,
+        "gain_over_baseline": 0.03809940619840419,
+        "gain_ci": [
+          0.021118744392041065,
+          0.05609545840062982
+        ],
+        "gain_relative_pct": 5.294019809759779,
+        "queries_baseline_is_best": 29,
+        "queries_strictly_better_than_baseline": 25,
+        "strict_wins": {
+          "bm25": 6,
+          "splade_pp_ed": 27,
+          "dense": 19
+        },
+        "queries_where_best_is_tied": 2,
+        "queries_where_all_tied": 0,
+        "mean_systems_at_best": 1.037037037037037,
+        "gain_share_top10pct_queries": 0.5262108082007779
+      },
+      "vs_bm25": {
+        "mean_diff": -0.2400320777400816,
+        "ci": [
+          -0.31446210883700854,
+          -0.17140627147935103
+        ],
+        "frac_queries_positive": 0.14814814814814814
+      },
+      "vs_dense": {
+        "mean_diff": -0.03142937569266665,
+        "ci": [
+          -0.06405789765531868,
+          -0.00122663798070687
+        ],
+        "frac_queries_positive": 0.42592592592592593
+      },
+      "quality_neutral": {
+        "definition": "every system in ['bm25', 'splade_pp_ed', 'dense'] produces an identical ndcg10 on the query",
+        "fraction": 0.0,
+        "n": 0,
+        "fraction_gain_le_0.001": 0.5555555555555556,
+        "fraction_gain_le_0.01": 0.5740740740740741
+      }
+    }
+  },
+  "coverage": {
+    "bm25": {
+      "judged_at_10_mean": 0.9944444444444445,
+      "queries_with_zero_judged_at_10": 0,
+      "queries_at_least_90pct_judged_at_10": 53
+    },
+    "splade_pp_ed": {
+      "judged_at_10_mean": 0.9703703703703704,
+      "queries_with_zero_judged_at_10": 0,
+      "queries_at_least_90pct_judged_at_10": 52
+    },
+    "dense": {
+      "judged_at_10_mean": 0.9370370370370369,
+      "queries_with_zero_judged_at_10": 0,
+      "queries_at_least_90pct_judged_at_10": 48
+    },
+    "hybrid_a0.06": {
+      "judged_at_10_mean": 0.9648148148148148,
+      "queries_with_zero_judged_at_10": 0,
+      "queries_at_least_90pct_judged_at_10": 49
+    }
+  },
+  "cost": {
+    "latency_serial_ms": {
+      "bm25": 35.56408170498908,
+      "splade_pp_ed": 183.42646026918666,
+      "dense": 1598.88703419175
+    },
+    "always_baseline_ms": 183.42646026918666,
+    "oracle3_ms": 204.16230872833802,
+    "oracle3_relative_cost": 1.1130472039242352,
+    "oracle3_gain_rr10": 0.035493827160493825,
+    "note": "perfect-information routing; a ceiling, not an achievable cost",
+    "threshold_curve": [
+      {
+        "tau": 0.0,
+        "n_routed": 54,
+        "frac_routed": 1.0,
+        "rr10": 0.9907407407407407,
+        "latency_ms": 204.16230872833802
+      },
+      {
+        "tau": 0.01,
+        "n_routed": 3,
+        "frac_routed": 0.05555555555555555,
+        "rr10": 0.9907407407407407,
+        "latency_ms": 204.16230872833802
+      },
+      {
+        "tau": 0.05,
+        "n_routed": 3,
+        "frac_routed": 0.05555555555555555,
+        "rr10": 0.9907407407407407,
+        "latency_ms": 204.16230872833802
+      },
+      {
+        "tau": 0.1,
+        "n_routed": 3,
+        "frac_routed": 0.05555555555555555,
+        "rr10": 0.9907407407407407,
+        "latency_ms": 204.16230872833802
+      },
+      {
+        "tau": 0.2,
+        "n_routed": 2,
+        "frac_routed": 0.037037037037037035,
+        "rr10": 0.9876543209876543,
+        "latency_ms": 206.9005009239713
+      },
+      {
+        "tau": 0.25,
+        "n_routed": 2,
+        "frac_routed": 0.037037037037037035,
+        "rr10": 0.9876543209876543,
+        "latency_ms": 206.9005009239713
+      },
+      {
+        "tau": 0.333,
+        "n_routed": 2,
+        "frac_routed": 0.037037037037037035,
+        "rr10": 0.9876543209876543,
+        "latency_ms": 206.9005009239713
+      },
+      {
+        "tau": 0.5,
+        "n_routed": 2,
+        "frac_routed": 0.037037037037037035,
+        "rr10": 0.9876543209876543,
+        "latency_ms": 206.9005009239713
+      },
+      {
+        "tau": 1.0,
+        "n_routed": 1,
+        "frac_routed": 0.018518518518518517,
+        "rr10": 0.9737654320987653,
+        "latency_ms": 180.68826807355344
+      }
+    ]
+  },
+  "figure": "/home/harsh-upadhyay/Documents/CS Projects/Query-Adaptive-Retrieval/figures/frontier_three_systems_dl20-passage.png"
+}

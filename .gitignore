@@ -1,0 +1,6 @@
+# too large for GitHub
+runs/hybrid_splade_dense.dev.txt
+runs/splade_pp_ed.msmarco-v1-passage.dev.txt
+runs/bm25.msmarco-v1-passage.dev.txt
+runs/dense.msmarco-v1-passage.dev.txt
+runs/hybrid_a0.06.msmarco-v1-passage.dev.txt

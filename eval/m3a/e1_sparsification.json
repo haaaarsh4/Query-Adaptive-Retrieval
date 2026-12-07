@@ -1,0 +1,189 @@
+{
+  "seed_base": 20261207,
+  "reps": 500,
+  "rule": "one relevant passage, grade at least 1, sampled uniformly per query per repetition",
+  "metric": "RR@10, unjudged treated as non-relevant",
+  "systems": [
+    "bm25",
+    "splade_pp_ed",
+    "dense"
+  ],
+  "dev_relative_gain_full_qrels": 0.2691,
+  "splits": {
+    "dl19-passage": {
+      "n_queries": 43,
+      "n_queries_without_positive": 0,
+      "positives_per_query": {
+        "min": 4,
+        "median": 75.0,
+        "max": 341,
+        "total": 4102
+      },
+      "full_qrels": {
+        "rr10": {
+          "bm25": 0.8233204134366925,
+          "splade_pp_ed": 0.9728682170542634,
+          "dense": 0.9767441860465116
+        },
+        "oracle3": 1.0,
+        "splade_baseline": 0.9728682170542634,
+        "gain_abs": 0.027131782945736437,
+        "gain_rel": 0.02788844621513945
+      },
+      "sparsified": {
+        "reps": 500,
+        "mean_rr10": {
+          "bm25": 0.048959874492432616,
+          "splade_pp_ed": 0.05787358803986706,
+          "dense": 0.05660948689553337
+        },
+        "sd_rr10": {
+          "bm25": 0.023209867634877597,
+          "splade_pp_ed": 0.023962189832446208,
+          "dense": 0.025199807010259024
+        },
+        "mean_abs_gain": 0.04810232558139535,
+        "mean_rel_gain": 1.0243208568906408,
+        "sd_rel_gain": 0.7476754444853805,
+        "p5_rel_gain": 0.28109515996718626,
+        "p50_rel_gain": 0.8154844585869765,
+        "p95_rel_gain": 2.5138418856414657,
+        "rel_gain_ci95": [
+          0.959389441714275,
+          1.0916352242849054
+        ]
+      },
+      "reproduction_ratio_R": 3.806469182053663,
+      "curve_by_k": [
+        {
+          "k": 1,
+          "mean_rel_gain": 0.9022869241966103,
+          "mean_abs_gain": 0.04810232558139535,
+          "sd_rel_gain": 0.5704725819145587
+        },
+        {
+          "k": 2,
+          "mean_rel_gain": 0.7583659299220801,
+          "mean_abs_gain": null,
+          "sd_rel_gain": 0.3870627583996624
+        },
+        {
+          "k": 5,
+          "mean_rel_gain": 0.5935460381926643,
+          "mean_abs_gain": null,
+          "sd_rel_gain": 0.22148656105913303
+        },
+        {
+          "k": 10,
+          "mean_rel_gain": 0.4682381507136567,
+          "mean_abs_gain": null,
+          "sd_rel_gain": 0.13539855948417773
+        },
+        {
+          "k": 20,
+          "mean_rel_gain": 0.32208850004186884,
+          "mean_abs_gain": null,
+          "sd_rel_gain": 0.07892505480663828
+        },
+        {
+          "k": "all",
+          "mean_rel_gain": 0.02788844621513945,
+          "mean_abs_gain": 0.027131782945736437,
+          "mean_rr_splade": 0.9728682170542634
+        }
+      ]
+    },
+    "dl20-passage": {
+      "n_queries": 54,
+      "n_queries_without_positive": 0,
+      "positives_per_query": {
+        "min": 3,
+        "median": 53.5,
+        "max": 217,
+        "total": 3606
+      },
+      "full_qrels": {
+        "rr10": {
+          "bm25": 0.8240740740740741,
+          "splade_pp_ed": 0.9552469135802468,
+          "dense": 0.9563492063492063
+        },
+        "oracle3": 0.9907407407407407,
+        "splade_baseline": 0.9552469135802468,
+        "gain_abs": 0.035493827160493825,
+        "gain_rel": 0.037156704361873995
+      },
+      "sparsified": {
+        "reps": 500,
+        "mean_rr10": {
+          "bm25": 0.06396597589653148,
+          "splade_pp_ed": 0.08745292475014695,
+          "dense": 0.08660376249265136
+        },
+        "sd_rr10": {
+          "bm25": 0.02374930538282278,
+          "splade_pp_ed": 0.02440325303159238,
+          "dense": 0.024896090073828033
+        },
+        "mean_abs_gain": 0.045816960611405055,
+        "mean_rel_gain": 0.5685146845733896,
+        "sd_rel_gain": 0.28273700044060074,
+        "p5_rel_gain": 0.20286462146580733,
+        "p50_rel_gain": 0.5300896751650019,
+        "p95_rel_gain": 1.1090810026323048,
+        "rel_gain_ci95": [
+          0.5449641742773152,
+          0.5936553910575743
+        ]
+      },
+      "reproduction_ratio_R": 2.1126521165863603,
+      "curve_by_k": [
+        {
+          "k": 1,
+          "mean_rel_gain": 0.5553704896093893,
+          "mean_abs_gain": 0.045816960611405055,
+          "sd_rel_gain": 0.29452393419704515
+        },
+        {
+          "k": 2,
+          "mean_rel_gain": 0.4763739039025677,
+          "mean_abs_gain": null,
+          "sd_rel_gain": 0.2027241379794164
+        },
+        {
+          "k": 5,
+          "mean_rel_gain": 0.3920694239621956,
+          "mean_abs_gain": null,
+          "sd_rel_gain": 0.13266607100741865
+        },
+        {
+          "k": 10,
+          "mean_rel_gain": 0.310940924830375,
+          "mean_abs_gain": null,
+          "sd_rel_gain": 0.07365631200946797
+        },
+        {
+          "k": 20,
+          "mean_rel_gain": 0.23070863611686868,
+          "mean_abs_gain": null,
+          "sd_rel_gain": 0.060022052841104394
+        },
+        {
+          "k": "all",
+          "mean_rel_gain": 0.037156704361873995,
+          "mean_abs_gain": 0.035493827160493825,
+          "mean_rr_splade": 0.9552469135802468
+        }
+      ]
+    }
+  },
+  "pooled": {
+    "R_per_split": [
+      3.806469182053663,
+      2.1126521165863603
+    ],
+    "R_mean": 2.9595606493200117,
+    "rule": "R at least 0.75 on both splits means the dev ceiling is mostly a label artefact",
+    "triggered": true
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "n_queries": 6980,
+  "strict_wins": {
+    "bm25": 618,
+    "splade_pp_ed": 1572,
+    "dense": 1226
+  },
+  "all_three_tied": 2115,
+  "ties_any": 3564,
+  "batch_sizes": [
+    1,
+    4,
+    16,
+    64,
+    256
+  ],
+  "rows": [
+    {
+      "batch_size": 1,
+      "cost_ms": {
+        "bm25": 35.12439606292173,
+        "splade_pp_ed": 182.9257930428721,
+        "dense": 1593.0545286415145
+      },
+      "always_splade_ms": 182.9257930428721,
+      "routed_ties_default_ms": 417.5212896775893,
+      "ratio_ties_default": 2.2824626463679474,
+      "routed_ties_cheapest_ms": 366.7860250409187,
+      "ratio_ties_cheapest": 2.005108295225242
+    },
+    {
+      "batch_size": 4,
+      "cost_ms": {
+        "bm25": 14.699735562317073,
+        "splade_pp_ed": 88.94572709174827,
+        "dense": 338.37530063232407
+      },
+      "always_splade_ms": 88.94572709174827,
+      "routed_ties_default_ms": 126.18306726303157,
+      "ratio_ties_default": 1.4186523781279867,
+      "routed_ties_cheapest_ms": 100.69690741997753,
+      "ratio_ties_cheapest": 1.1321162995959078
+    },
+    {
+      "batch_size": 16,
+      "cost_ms": {
+        "bm25": 8.343897958286107,
+        "splade_pp_ed": 61.06305115353316,
+        "dense": 105.70923516424372
+      },
+      "always_splade_ms": 61.06305115353316,
+      "routed_ties_default_ms": 64.23723237451718,
+      "ratio_ties_default": 1.0519820277732774,
+      "routed_ties_cheapest_ms": 46.14051445821175,
+      "ratio_ties_cheapest": 0.7556208474122738
+    },
+    {
+      "batch_size": 64,
+      "cost_ms": {
+        "bm25": 7.224169743619859,
+        "splade_pp_ed": 54.92912722080946,
+        "dense": 82.06748807514086
+      },
+      "always_splade_ms": 54.92912722080946,
+      "routed_ties_default_ms": 55.47210239079616,
+      "ratio_ties_default": 1.009885013606788,
+      "routed_ties_cheapest_ms": 39.09658976682104,
+      "ratio_ties_cheapest": 0.7117642632415541
+    },
+    {
+      "batch_size": 256,
+      "cost_ms": {
+        "bm25": 6.5507962567731735,
+        "splade_pp_ed": 53.8215936742723,
+        "dense": 77.5226370374672
+      },
+      "always_splade_ms": 53.8215936742723,
+      "routed_ties_default_ms": 53.79926220711793,
+      "ratio_ties_default": 0.9995850835021809,
+      "routed_ties_cheapest_ms": 37.57278217669846,
+      "ratio_ties_cheapest": 0.6980986554223669
+    }
+  ],
+  "preregistered_checks": [
+    {
+      "batch_size": 16,
+      "ties_default_within_5pct": false,
+      "ties_cheapest_at_most_0.75": false
+    },
+    {
+      "batch_size": 64,
+      "ties_default_within_5pct": true,
+      "ties_cheapest_at_most_0.75": true
+    }
+  ],
+  "claims_survive": false
+}

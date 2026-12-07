@@ -1,0 +1,40 @@
+{
+  "dense": {
+    "omp1": {
+      "system": "dense",
+      "mode": "faiss index.search (scan only)",
+      "omp_num_threads": "1",
+      "n": 40,
+      "mean_ms": 1478.1000860617496,
+      "p50_ms": 1471.9011600827798
+    },
+    "omp8": {
+      "system": "dense",
+      "mode": "faiss index.search (scan only)",
+      "omp_num_threads": "8",
+      "n": 40,
+      "mean_ms": 690.693287254544,
+      "p50_ms": 618.0620385566726
+    },
+    "speedup_omp8_over_omp1": 2.1400238185853677
+  },
+  "splade_pp_ed": {
+    "omp1": {
+      "system": "splade_pp_ed",
+      "mode": "LuceneImpactSearcher.search (encode + search)",
+      "omp_num_threads": "1",
+      "n": 40,
+      "mean_ms": 247.445180156501,
+      "p50_ms": 241.4319730596617
+    },
+    "omp8": {
+      "system": "splade_pp_ed",
+      "mode": "LuceneImpactSearcher.search (encode + search)",
+      "omp_num_threads": "8",
+      "n": 40,
+      "mean_ms": 187.0661347231362,
+      "p50_ms": 182.27395950816572
+    },
+    "speedup_omp8_over_omp1": 1.3227684450888328
+  }
+}

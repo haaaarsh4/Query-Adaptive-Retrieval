@@ -1,0 +1,42 @@
+{
+  "system": "splade_pp_ed",
+  "k": 1000,
+  "n_queries": 200,
+  "seed": 20261206,
+  "encode": {
+    "n": 200,
+    "mean_ms": 27.93810330098495,
+    "p50_ms": 27.394779957830906,
+    "p90_ms": 31.241429038345814,
+    "sum_s": 5.58762066019699
+  },
+  "search_only": {
+    "n": 200,
+    "mean_ms": 180.4720229434315,
+    "p50_ms": 170.06080108694732,
+    "p90_ms": 275.41414415463805,
+    "sum_s": 36.0944045886863
+  },
+  "total_end_to_end": {
+    "n": 200,
+    "mean_ms": 208.41012624441646,
+    "p50_ms": 198.16043484024704,
+    "p90_ms": 300.47562601976097,
+    "sum_s": 41.68202524888329
+  },
+  "encode_share_of_total": 0.13405348293019156,
+  "search_share_of_total": 0.8659465170698084,
+  "active_terms_per_query": {
+    "mean": 44.425,
+    "p50": 44.0,
+    "p90": 67.1,
+    "max": 107
+  },
+  "env": {
+    "JAVA_HOME": "/u50/upadhh1/.local/jdk21",
+    "OMP_NUM_THREADS": "8",
+    "CUDA_VISIBLE_DEVICES": "",
+    "THREADS": "8"
+  },
+  "note": "search_only is measured as total minus encode in the same process; it is not JVM-internal instrumentation."
+}

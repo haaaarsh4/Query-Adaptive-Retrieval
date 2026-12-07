@@ -1,0 +1,13 @@
+timestamp	system	split	hits	threads	batch_size	params	index	wall_s	qids
+2026-12-06T17:22:03-05:00	bm25	msmarco-v1-passage.dev	1000	8	36	bm25 k1=0.9 b=0.4	msmarco-v1-passage	69.05	6974598
+2026-12-06T17:22:13-05:00	bm25	dl19-passage	1000	8	36	bm25 k1=0.9 b=0.4	msmarco-v1-passage	9.23	43000
+2026-12-06T17:22:23-05:00	bm25	dl20-passage	1000	8	36	bm25 k1=0.9 b=0.4	msmarco-v1-passage	10.37	200000
+2026-12-06T17:30:57-05:00	splade_pp_ed	msmarco-v1-passage.dev	1000	8	36	impact encoder=naver/splade-cocondenser-ensembledistil	msmarco-v1-passage.splade-pp-ed	407.04	6980
+2026-12-06T17:31:11-05:00	splade_pp_ed	dl19-passage	1000	8	36	impact encoder=naver/splade-cocondenser-ensembledistil	msmarco-v1-passage.splade-pp-ed	13.29	43
+2026-12-06T17:31:31-05:00	splade_pp_ed	dl20-passage	1000	8	36	impact encoder=naver/splade-cocondenser-ensembledistil	msmarco-v1-passage.splade-pp-ed	20.20	200
+2026-12-06T19:15:40-05:00	dense	msmarco-v1-passage.dev	1000	8	36	faiss flat, encoder=castorini/tct_colbert-v2-hnp-msmarco, l2_norm=off	msmarco-v1-passage.tct_colbert-v2-hnp	1093.98	6980
+2026-12-06T19:16:12-05:00	dense	dl19-passage	1000	8	36	faiss flat, encoder=castorini/tct_colbert-v2-hnp-msmarco, l2_norm=off	msmarco-v1-passage.tct_colbert-v2-hnp	32.17	43
+2026-12-06T19:16:58-05:00	dense	dl20-passage	1000	8	36	faiss flat, encoder=castorini/tct_colbert-v2-hnp-msmarco, l2_norm=off	msmarco-v1-passage.tct_colbert-v2-hnp	45.68	200
+2026-12-06T19:32:04-05:00	hybrid_a0.06	msmarco-v1-passage.dev	1000	8	36	alpha=0.06, bm25 k1=0.9 b=0.4, encoder=castorini/tct_colbert-v2-hnp-msmarco	msmarco-v1-passage.tct_colbert-v2-hnp+msmarco-v1-passage	769.40	6980
+2026-12-06T19:32:38-05:00	hybrid_a0.06	dl19-passage	1000	8	36	alpha=0.06, bm25 k1=0.9 b=0.4, encoder=castorini/tct_colbert-v2-hnp-msmarco	msmarco-v1-passage.tct_colbert-v2-hnp+msmarco-v1-passage	34.10	43
+2026-12-06T19:33:29-05:00	hybrid_a0.06	dl20-passage	1000	8	36	alpha=0.06, bm25 k1=0.9 b=0.4, encoder=castorini/tct_colbert-v2-hnp-msmarco	msmarco-v1-passage.tct_colbert-v2-hnp+msmarco-v1-passage	51.06	200
