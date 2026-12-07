@@ -6,14 +6,17 @@ SPLADE++ ED turned out to be the strongest single system here, so the interestin
 
 ## Credit
 
-Nearly everything in here stands on work by **Dr. Jimmy Lin** and the group he leads at the University of Waterloo. This is a short study, and it is very much inspired by the way his group works: measure the cost, check the labels, and publish the regression numbers so someone else can repeat you.
+Nearly everything here stands on work by **Dr. Jimmy Lin** and his group at the University of Waterloo. This short study is very much inspired by the way they work: measure the cost, check the labels, and publish the regression numbers so others can repeat them.
 
-- [Anserini](https://github.com/castorini/anserini) is his group's Lucene toolkit for reproducible IR research. Every ranking in this repository came out of it, through the command line, unchanged.
-- [Pyserini](https://github.com/castorini/pyserini) is the Python side of that project, and it is what I actually typed. The prebuilt MS MARCO indexes are the ones his group hosts, `trec_eval` reached me through Anserini's fatjar, and the published 2CR regression tables were the reference I checked all four reproductions against.
+| Resource | How I used it |
+| :--- | :--- |
+| [**Anserini**](https://github.com/castorini/anserini) | The group's Lucene toolkit for reproducible IR research. Every ranking here came out of it, unchanged, through the command line. It also supplied `trec_eval` through its fatjar. |
+| [**Pyserini**](https://github.com/castorini/pyserini) | The Python side of the project, and what I actually typed. I used the prebuilt MS MARCO indexes the group hosts. |
+| **2CR regression tables** | The published reference I checked all four reproductions against. |
 
-Without those three things this study would have been several weeks of index building followed by worse measurements than the ones here. The tools did not just save time, they made the numbers trustworthy enough to argue with.
+Without these three, this study would have meant several weeks of index building, followed by worse measurements. They didn't just save time; they made the numbers trustworthy enough to argue with.
 
-To be clear about what this is and is not: it is an independent student study. It was not done with Dr. Lin or his group, and they have not seen it. Any mistakes are entirely mine.
+> **Note:** This is an independent student study. It was not done with Dr. Lin or his group, and they have not seen it. Any mistakes are entirely mine.
 
 ## The question
 
@@ -86,4 +89,4 @@ There are no loose scripts. Each experiment is one function in one cell, and the
 
 The measurements used 8 of 64 available cores at `nice` 10, with the GPUs hidden and a CPU-only torch build. Judgments were never used to tune or select anything. The diagnostics registered their thresholds before the numbers existed, and one of them failed: the pre-registered cost check misses at batch 16 by a small margin, and `eval/m3a/e2_routed_cost.json` records it as a failure instead of rounding it away. If you quote the "cost neutral when batched" line, quote it with batch 64 attached.
 
-If something here looks wrong, it probably is somewhere, and I would love to learn exactly where I went wrong.
+I'm new to this, so there are probably mistakes in here. If you spot one, I'd love to know exactly where I went wrong, because I'm really keen to learn and improve.
