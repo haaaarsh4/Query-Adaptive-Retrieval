@@ -6,15 +6,11 @@ SPLADE++ ED turned out to be the strongest single system here, so the interestin
 
 ## Credit
 
-Nearly everything here stands on work by **Dr. Jimmy Lin** and his group at the University of Waterloo. This short study is very much inspired by the way they work: measure the cost, check the labels, and publish the regression numbers so others can repeat them.
-
 | Resource | How I used it |
 | :--- | :--- |
 | [**Anserini**](https://github.com/castorini/anserini) | The group's Lucene toolkit for reproducible IR research. Every ranking here came out of it, unchanged, through the command line. It also supplied `trec_eval` through its fatjar. |
 | [**Pyserini**](https://github.com/castorini/pyserini) | The Python side of the project, and what I actually typed. I used the prebuilt MS MARCO indexes the group hosts. |
 | **2CR regression tables** | The published reference I checked all four reproductions against. |
-
-Without these three, this study would have meant several weeks of index building, followed by worse measurements. They didn't just save time; they made the numbers trustworthy enough to argue with.
 
 > **Note:** This is an independent student study. It was not done with Dr. Lin or his group, and they have not seen it. Any mistakes are entirely mine.
 
